@@ -1210,6 +1210,11 @@ EXPORT void my_g_ptr_array_set_free_func(x64emu_t* emu, void* array, void* notif
     my->g_ptr_array_set_free_func(array, findFreeFct(notify));
 }
 
+EXPORT void* my_g_ptr_array_copy(x64emu_t* emu, void* array, void* func, void* data)
+{
+    return my->g_ptr_array_copy(array, findCopyFct(func), data);
+}
+
 EXPORT void my_g_ptr_array_sort(x64emu_t* emu, void* array, void* comp)
 {
     my->g_ptr_array_sort(array, findGCompareFuncFct(comp));
