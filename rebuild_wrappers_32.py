@@ -878,6 +878,7 @@ def readFiles(files: Iterable[str]) -> Tuple[JumbledFunctions, JumbledFunctions,
 							 or match("libgl",        "libegl")     \
 							 or match("libgl",        "libglx")     \
 							 or match("libgl",        "libglxnvidia")\
+							 or match("libglxnvidia", "libegl")     \
 							 \
 							 or match("libc",        "tcmallocminimal") \
 							 or match("libc",        "ldlinux") 	\

@@ -1,0 +1,547 @@
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /home/xlie/.local/share/Steam/steamrt64/libopenvr_api.so
+[BOX64] Using native(wrapped) libGL.so.1
+[BOX64] Using emulated crashhandler.so
+[BOX64] Using emulated /home/xlie/.local/share/Steam/steamrt64/libaudio.so
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM LRCPC LRCPC2 FLAGM2 FRINT FCMA
+[BOX64] Running on Cortex-A510 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 19.2 MHz emulating 2.4 GHz
+[BOX64] Detected 48bits at least of address space
+[BOX32] BOX64 will force the used of emulated libs for libfontconfig.so.1 libpangoft2-1.0.so.0 libpango-1.0.so.0 
+[BOX32] Counted 103 Env var
+[BOX32] Library search path: 
+[BOX32] Binary search path: ./:bin/:/home/xlie/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/bin/:/usr/local/bin/:/usr/bin/:/bin/:/usr/local/sbin/:/var/lib/flatpak/exports/bin/:/usr/bin/site_perl/:/usr/bin/vendor_perl/:/usr/bin/core_perl/:/home/xlie/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/pressure-vessel/bin/
+[BOX32] Looking for /home/xlie/.local/share/Steam/steamrt64/../ubuntu12_32/gldriverquery
+[BOX32] BOX64ENV: Variables overridden:
+        BOX64_EMULATED_LIBS=libfontconfig.so.1:libpangoft2-1.0.so.0:libpango-1.0.so.0
+        BOX64_LOG=1
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM LRCPC LRCPC2 FLAGM2 FRINT FCMA
+[BOX64] Running on Cortex-A510 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 19.2 MHz emulating 2.4 GHz
+[BOX64] Detected 48bits at least of address space
+[BOX32] BOX64 will force the used of emulated libs for libfontconfig.so.1 libpangoft2-1.0.so.0 libpango-1.0.so.0 
+[BOX32] Counted 104 Env var
+[BOX32] Library search path: 
+[BOX32] Binary search path: ./:bin/:/home/xlie/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/bin/:/usr/local/bin/:/usr/bin/:/bin/:/usr/local/sbin/:/var/lib/flatpak/exports/bin/:/usr/bin/site_perl/:/usr/bin/vendor_perl/:/usr/bin/core_perl/:/home/xlie/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/pressure-vessel/bin/
+[BOX32] Looking for /home/xlie/.local/share/Steam/steamrt64/../ubuntu12_32/gldriverquery
+[BOX32] BOX64ENV: Variables overridden:
+        BOX64_EMULATED_LIBS=libfontconfig.so.1:libpangoft2-1.0.so.0:libpango-1.0.so.0
+        BOX64_LOG=1
+[BOX32] Personality set to 32bits
+[BOX32] Using Box32 to load 32bits elf
+[1210/194644.893077:WARNING:crash_reporting.cc(271)] Failed to set crash key: UserID with value: 0
+[1210/194644.893895:WARNING:crash_reporting.cc(271)] Failed to set crash key: BuildID with value: 1794536281
+[1210/194644.893935:WARNING:crash_reporting.cc(271)] Failed to set crash key: SteamUniverse with value: Public
+[1210/194644.893968:WARNING:crash_reporting.cc(271)] Failed to set crash key: Vendor with value: Valve
+[1210/194644.894002:WARNING:crash_reporting.cc(271)] Failed to set crash key: Platform with value: Linux
+[BOX32] Memory higher than 32bits reserved
+[BOX32] Rename process to "gldriverquery"
+[BOX32] Using native(wrapped) libSDL2-2.0.so.0
+[BOX32] Using native(wrapped) libdl.so.2
+[BOX32] Using native(wrapped) libm.so.6
+[BOX32] Using native(wrapped) librt.so.1
+[BOX32] Using native(wrapped) libpthread.so.0
+[BOX32] Using native(wrapped) libc.so.6
+[BOX32] Using native(wrapped) ld-linux.so.2
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM LRCPC LRCPC2 FLAGM2 FRINT FCMA
+[BOX64] Running on Cortex-A510 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 19.2 MHz emulating 2.4 GHz
+[BOX64] Detected 48bits at least of address space
+[BOX64] BOX64 will force the used of emulated libs for libfontconfig.so.1 libpangoft2-1.0.so.0 libpango-1.0.so.0 
+[BOX64] Counted 103 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: ./:bin/:/home/xlie/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/bin/:/usr/local/bin/:/usr/bin/:/bin/:/usr/local/sbin/:/var/lib/flatpak/exports/bin/:/usr/bin/site_perl/:/usr/bin/vendor_perl/:/usr/bin/core_perl/:/home/xlie/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/pressure-vessel/bin/
+[BOX64] Looking for /home/xlie/.local/share/Steam/steamrt64/../ubuntu12_64/vulkandriverquery
+[BOX64] BOX64ENV: Variables overridden:
+        BOX64_EMULATED_LIBS=libfontconfig.so.1:libpangoft2-1.0.so.0:libpango-1.0.so.0
+        BOX64_LOG=1
+[BOX64] Rename process to "vulkandriverquery"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using native(wrapped) libvulkan.so.1
+[BOX64] Using native(wrapped) libgtk-3.so.0
+[BOX64] Using native(wrapped) libgdk-3.so.0
+[BOX64] Using native(wrapped) libgdk_pixbuf-2.0.so.0
+[BOX64] Using native(wrapped) libpangocairo-1.0.so.0
+[BOX64] Warning, function gdk_texture_get_width not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_texture_get_width not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_texture_get_width not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_texture_get_width not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_texture_get_height not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_texture_get_height not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_texture_get_height not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_texture_get_height not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_texture_download not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_texture_download not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_texture_download not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_texture_download not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_display_map_keycode not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_display_map_keycode not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_display_map_keycode not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_display_map_keycode not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_paintable_snapshot not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_paintable_snapshot not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_paintable_snapshot not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_paintable_snapshot not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_paintable_get_type not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_paintable_get_type not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_paintable_get_type not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_paintable_get_type not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_memory_texture_new not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_memory_texture_new not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_memory_texture_new not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_memory_texture_new not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_paintable_get_intrinsic_width not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_paintable_get_intrinsic_width not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_paintable_get_intrinsic_width not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_paintable_get_intrinsic_width not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_paintable_get_intrinsic_height not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_paintable_get_intrinsic_height not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_paintable_get_intrinsic_height not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_paintable_get_intrinsic_height not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_wayland_toplevel_set_transient_for_exported not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_wayland_toplevel_set_transient_for_exported not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_wayland_toplevel_set_transient_for_exported not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_wayland_toplevel_set_transient_for_exported not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_x11_surface_get_xid not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_x11_surface_get_xid not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_x11_surface_get_xid not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_x11_surface_get_xid not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_key_event_get_keycode not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_key_event_get_keycode not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_key_event_get_keycode not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_key_event_get_keycode not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_key_event_get_keyval not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_key_event_get_keyval not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_key_event_get_keyval not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_key_event_get_keyval not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_event_get_surface not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_event_get_surface not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_event_get_surface not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_event_get_surface not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_event_get_modifier_state not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_event_get_modifier_state not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_event_get_modifier_state not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_event_get_modifier_state not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_toplevel_get_type not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_toplevel_get_type not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_toplevel_get_type not found in lib libgdk-3.so.0
+[BOX64] Warning, function gdk_toplevel_get_type not found in lib libgdk-3.so.0
+[BOX64] Warning, function gtk_widget_set_css_classes not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_widget_set_css_classes not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_widget_set_css_classes not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_widget_set_css_classes not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_widget_measure not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_widget_measure not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_widget_measure not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_widget_measure not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_snapshot_new not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_snapshot_new not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_snapshot_new not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_snapshot_new not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_snapshot_free_to_node not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_snapshot_free_to_node not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_snapshot_free_to_node not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_snapshot_free_to_node not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_im_context_set_client_widget not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_im_context_set_client_widget not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_im_context_set_client_widget not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_im_context_set_client_widget not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_widget_get_native not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_widget_get_native not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_widget_get_native not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_widget_get_native not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_native_get_surface not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_native_get_surface not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_native_get_surface not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_native_get_surface not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_im_context_filter_key not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_im_context_filter_key not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_im_context_filter_key not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_im_context_filter_key not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_file_chooser_get_filters not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_file_chooser_get_filters not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_file_chooser_get_filters not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_file_chooser_get_filters not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_window_set_hide_on_close not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_window_set_hide_on_close not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_window_set_hide_on_close not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_window_set_hide_on_close not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_snapshot_render_background not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_snapshot_render_background not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_snapshot_render_background not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_snapshot_render_background not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_style_context_add_provider_for_display not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_style_context_add_provider_for_display not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_style_context_add_provider_for_display not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_style_context_add_provider_for_display not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_style_context_remove_provider_for_display not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_style_context_remove_provider_for_display not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_style_context_remove_provider_for_display not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_style_context_remove_provider_for_display not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_window_destroy not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_window_destroy not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_window_destroy not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_window_destroy not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_icon_theme_get_for_display not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_icon_theme_get_for_display not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_icon_theme_get_for_display not found in lib libgtk-3.so.0
+[BOX64] Warning, function gtk_icon_theme_get_for_display not found in lib libgtk-3.so.0
+[BOX64] Using native(wrapped) libX11-xcb.so.1
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM LRCPC LRCPC2 FLAGM2 FRINT FCMA
+[BOX64] Running on Cortex-A510 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 19.2 MHz emulating 2.4 GHz
+[BOX64] Detected 48bits at least of address space
+[BOX32] BOX64 will force the used of emulated libs for libfontconfig.so.1 libpangoft2-1.0.so.0 libpango-1.0.so.0 
+[BOX32] Counted 103 Env var
+[BOX32] Library search path: 
+[BOX32] Binary search path: ./:bin/:/home/xlie/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/bin/:/usr/local/bin/:/usr/bin/:/bin/:/usr/local/sbin/:/var/lib/flatpak/exports/bin/:/usr/bin/site_perl/:/usr/bin/vendor_perl/:/usr/bin/core_perl/:/home/xlie/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/pressure-vessel/bin/
+[BOX32] Looking for /home/xlie/.local/share/Steam/steamrt64/../ubuntu12_32/vulkandriverquery
+[BOX32] BOX64ENV: Variables overridden:
+        BOX64_EMULATED_LIBS=libfontconfig.so.1:libpangoft2-1.0.so.0:libpango-1.0.so.0
+        BOX64_LOG=1
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM LRCPC LRCPC2 FLAGM2 FRINT FCMA
+[BOX64] Running on Cortex-A510 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 19.2 MHz emulating 2.4 GHz
+[BOX64] Detected 48bits at least of address space
+[BOX32] BOX64 will force the used of emulated libs for libfontconfig.so.1 libpangoft2-1.0.so.0 libpango-1.0.so.0 
+[BOX32] Counted 104 Env var
+[BOX32] Library search path: 
+[BOX32] Binary search path: ./:bin/:/home/xlie/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/bin/:/usr/local/bin/:/usr/bin/:/bin/:/usr/local/sbin/:/var/lib/flatpak/exports/bin/:/usr/bin/site_perl/:/usr/bin/vendor_perl/:/usr/bin/core_perl/:/home/xlie/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/pressure-vessel/bin/
+[BOX32] Looking for /home/xlie/.local/share/Steam/steamrt64/../ubuntu12_32/vulkandriverquery
+[BOX32] BOX64ENV: Variables overridden:
+        BOX64_EMULATED_LIBS=libfontconfig.so.1:libpangoft2-1.0.so.0:libpango-1.0.so.0
+        BOX64_LOG=1
+[BOX32] Personality set to 32bits
+[BOX32] Using Box32 to load 32bits elf
+[BOX32] Memory higher than 32bits reserved
+[BOX32] Rename process to "vulkandriverquery"
+[BOX32] Using native(wrapped) libdl.so.2
+[BOX32] Using native(wrapped) libpthread.so.0
+[BOX32] Using native(wrapped) libc.so.6
+[BOX32] Using native(wrapped) ld-linux.so.2
+[BOX32] Using native(wrapped) librt.so.1
+[BOX32] Using emulated /home/xlie/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/pressure-vessel/bin/../../steamrt3c_platform_3c.0.20261103.268067/files/lib/i386-linux-gnu/libvulkan.so.1
+[BOX32] Error loading needed lib libvulkan_freedreno.so
+[BOX32] Warning: Cannot dlopen("libvulkan_freedreno.so"/0x7661d4c0, 1)
+[BOX32] Error loading needed lib libvulkan_freedreno.so
+[BOX32] Warning: Cannot dlopen("libvulkan_freedreno.so"/0x7661d690, 1)
+[BOX32] Error loading needed lib libvulkan_freedreno.so
+[BOX32] Warning: Cannot dlopen("libvulkan_freedreno.so"/0x7661ae40, 1)
+Vulkan missing requested extension 'VK_KHR_surface'.
+Vulkan missing requested extension 'VK_KHR_xlib_surface'.
+BInit - Unable to initialize Vulkan!
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 19: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 20: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 23: invalid constant used : monospace
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 42: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 43: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 46: invalid constant used : sans-serif
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 68: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 69: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 72: invalid constant used : serif
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 88: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 89: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 92: invalid constant used : emoji
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 108: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 109: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 112: invalid constant used : math
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 120: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 121: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 124: invalid constant used : system-ui
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 132: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 133: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 136: invalid constant used : cursive
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 144: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 145: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 148: invalid constant used : fantasy
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 156: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 157: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 160: invalid constant used : ui-sans-serif
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 168: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 169: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 172: invalid constant used : ui-serif
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 180: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 181: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 184: invalid constant used : ui-monospace
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 192: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 193: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 196: invalid constant used : ui-rounded
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 204: invalid attribute 'xsi:nil'
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 205: invalid constant used : 
+Fontconfig warning: "/etc/fonts/conf.d/48-guessfamily.conf", line 208: invalid constant used : fangsong
+Fontconfig warning: "/etc/fonts/conf.d/48-spacing.conf", line 14: invalid constant used : monospace
+Fontconfig warning: "/etc/fonts/conf.d/49-sansserif.conf", line 10: invalid constant used : serif
+Fontconfig warning: "/etc/fonts/conf.d/49-sansserif.conf", line 18: invalid constant used : sans-serif
+Fontconfig warning: "/etc/fonts/conf.d/49-sansserif.conf", line 26: invalid constant used : monospace
+Fontconfig warning: "/etc/fonts/conf.d/49-sansserif.conf", line 34: invalid constant used : emoji
+Fontconfig warning: "/etc/fonts/conf.d/49-sansserif.conf", line 42: invalid constant used : math
+[BOX64] Using native(wrapped) libudev.so.1
+[BOX64] Using native(wrapped) libpci.so.3
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 19: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 20: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 23: invalid constant used : monospace
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 42: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 43: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 46: invalid constant used : sans-serif
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 68: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 69: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 72: invalid constant used : serif
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 88: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 89: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 92: invalid constant used : emoji
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 108: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 109: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 112: invalid constant used : math
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 120: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 121: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 124: invalid constant used : system-ui
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 132: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 133: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 136: invalid constant used : cursive
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 144: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 145: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 148: invalid constant used : fantasy
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 156: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 157: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 160: invalid constant used : ui-sans-serif
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 168: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 169: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 172: invalid constant used : ui-serif
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 180: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 181: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 184: invalid constant used : ui-monospace
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 192: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 193: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 196: invalid constant used : ui-rounded
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 204: invalid attribute 'xsi:nil'
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 205: invalid constant used : 
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-guessfamily.conf", line 208: invalid constant used : fangsong
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/48-spacing.conf", line 14: invalid constant used : monospace
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/49-sansserif.conf", line 10: invalid constant used : serif
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/49-sansserif.conf", line 18: invalid constant used : sans-serif
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/49-sansserif.conf", line 26: invalid constant used : monospace
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/49-sansserif.conf", line 34: invalid constant used : emoji
+Fontconfig warning: "/usr/share/fontconfig/conf.avail/49-sansserif.conf", line 42: invalid constant used : math
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM LRCPC LRCPC2 FLAGM2 FRINT FCMA
+[BOX64] Running on Cortex-A510 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 19.2 MHz emulating 2.4 GHz
+[BOX64] Detected 48bits at least of address space
+[BOX64] BOX64 will force the used of emulated libs for libfontconfig.so.1 libpangoft2-1.0.so.0 libpango-1.0.so.0 
+[BOX64] Counted 90 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: ./:bin/:/home/xlie/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/bin/:/usr/local/bin/:/usr/bin/:/bin/:/usr/local/sbin/:/var/lib/flatpak/exports/bin/:/usr/bin/site_perl/:/usr/bin/vendor_perl/:/usr/bin/core_perl/:/home/xlie/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/pressure-vessel/bin/
+[BOX64] Looking for /home/xlie/.local/share/Steam/steamrt64/steamwebhelper
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM LRCPC LRCPC2 FLAGM2 FRINT FCMA
+[BOX64] Running on Cortex-A510 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 19.2 MHz emulating 2.4 GHz
+[BOX64] BOX64ENV: Variables overridden:
+        BOX64_DYNAREC_BIGBLOCK=3
+        BOX64_DYNAREC_FASTROUND=0
+        BOX64_DYNAREC_SAFEFLAGS=0
+        BOX64_DYNAREC_STRONGMEM=1
+        BOX64_EMULATED_LIBS=libfontconfig.so.1:libpangoft2-1.0.so.0:libpango-1.0.so.0
+        BOX64_LOG=1
+[BOX64] argv[1]="--type=utility"
+[BOX64] argv[2]="--utility-sub-type=network.mojom.NetworkService"
+[BOX64] argv[3]="--lang=en-US"
+[BOX64] argv[4]="--service-sandbox-type=none"
+[BOX64] argv[5]="--no-sandbox"
+[BOX64] argv[6]="--enable-crash-reporter=,"
+[BOX64] argv[7]="--change-stack-guard-on-fork=enable"
+[BOX64] argv[8]="--enable-chrome-runtime"
+[BOX64] argv[9]="--user-data-dir=/home/xlie/.local/share/Steam/config/htmlcache"
+[BOX64] argv[10]="--user-agent-product=Valve Steam Client"
+[BOX64] argv[11]="--buildid=1794536281"
+[BOX64] argv[12]="--steamid=0"
+[BOX64] argv[13]="--valve-initial-threadpool-size=4"
+[BOX64] argv[14]="--shared-files"
+[BOX64] argv[15]="--field-trial-handle=3,i,2816733504368769738,263839539430331311,262144"
+[BOX64] argv[16]="--enable-features=PlatformHEVCDecoderSupport"
+[BOX64] argv[17]="--disable-features=BlockPromptsIfIgnoredOften,SpareRendererForSitePerProcess,ValveFFmpegAllowLowDelayHEVC,WebUsbDeviceDetection,WinRetrieveSuggestionsOnlyOnDemand"
+[BOX64] argv[18]="--variations-seed-version"
+[BOX64] argv[19]="--log-file=/home/xlie/.local/share/Steam/logs/cef_log.txt"
+[BOX64] Rename process to "steamwebhelper"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) librt.so.1
+../webhelper/html_chrome.cpp (622) : CefCrashReportingEnabled()
+12/10 19:46:45 Init: Installing breakpad exception handler for appid(cefwebhelper)/version(1794536281)/tid(5557)
+[BOX64] clone(syscall): process-creating clone not done with fork(), flags=0x800600
+12/10 19:46:45 Failed writing minidump, nothing to upload.
+[BOX64] Using native(wrapped) libXcursor.so.1
+[BOX64] Using native(wrapped) libXss.so.1
+[BOX64] Using emulated /home/xlie/.local/share/Steam/linux64/steamclient.so
+[BOX64] Using emulated libcef.so
+[BOX64] Using emulated libSDL3.so.0
+[BOX64] Using emulated libtier0_s.so
+[BOX64] Using emulated libvstdlib_s.so
+[BOX64] Using native(wrapped) libgobject-2.0.so.0
+[BOX64] Using native(wrapped) libglib-2.0.so.0
+[BOX64] Using native(wrapped) libgio-2.0.so.0
+[BOX64] Using native(wrapped) libgmodule-2.0.so.0
+[BOX64] Using native(wrapped) libz.so.1
+[BOX64] Using native(wrapped) libX11.so.6
+[BOX64] Using native(wrapped) libxcb.so.1
+[BOX64] Using native(wrapped) libXau.so.6
+[BOX64] Using native(wrapped) libXdmcp.so.6
+[BOX64] Using native(wrapped) libXi.so.6
+[BOX64] Using native(wrapped) libXext.so.6
+[BOX64] Using native(wrapped) libXrender.so.1
+[BOX64] Using native(wrapped) libXtst.so.6
+[BOX64] Using native(wrapped) libXrandr.so.2
+[BOX64] Using native(wrapped) libXcomposite.so.1
+[BOX64] Using native(wrapped) libXdamage.so.1
+[BOX64] Using native(wrapped) libGL.so.1
+[BOX64] Using native(wrapped) libibus-1.0.so.5
+[BOX64] Using native(wrapped) libm.so.6
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using native(wrapped) libnss3.so
+[BOX64] Using native(wrapped) libnssutil3.so
+[BOX64] Using native(wrapped) libsmime3.so
+[BOX64] Using native(wrapped) libnspr4.so
+[BOX64] Using native(wrapped) libdbus-1.so.3
+[BOX64] Using native(wrapped) libatk-1.0.so.0
+[BOX64] Using native(wrapped) libatk-bridge-2.0.so.0
+[BOX64] Using native(wrapped) libSM.so.6
+[BOX64] Using native(wrapped) libICE.so.6
+[BOX64] Using native(wrapped) libcups.so.2
+[BOX64] Using native(wrapped) libdrm.so.2
+[BOX64] Using native(wrapped) libXfixes.so.3
+[BOX64] Using native(wrapped) libexpat.so.1
+[BOX64] Using native(wrapped) libxkbcommon.so.0
+[BOX64] Using native(wrapped) libgbm.so.1
+[BOX64] Using emulated /home/xlie/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/pressure-vessel/bin/../../steamrt3c_platform_3c.0.20261103.268067/files/lib/x86_64-linux-gnu/libpango-1.0.so.0
+[BOX64] Using native(wrapped) libcairo.so.2
+[BOX64] Using native(wrapped) libasound.so.2
+[BOX64] Using native(wrapped) libatspi.so.0
+[BOX64] Using emulated /home/xlie/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/pressure-vessel/bin/../../steamrt3c_platform_3c.0.20261103.268067/files/lib/x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] Using emulated /home/xlie/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/pressure-vessel/bin/../../steamrt3c_platform_3c.0.20261103.268067/files/lib/x86_64-linux-gnu/libfribidi.so.0
+[BOX64] Using emulated /home/xlie/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/pressure-vessel/bin/../../steamrt3c_platform_3c.0.20261103.268067/files/lib/x86_64-linux-gnu/libthai.so.0
+[BOX64] Using native(wrapped) libharfbuzz.so.0
+[BOX64] Using emulated /home/xlie/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/pressure-vessel/bin/../../steamrt3c_platform_3c.0.20261103.268067/files/lib/x86_64-linux-gnu/libdatrie.so.1
+[BOX64] Warning: Weak Symbol __gcov_dump not found, cannot apply R_X86_64_JUMP_SLOT @0x7fff0d07b0a0 (0xc7971a6)
+[BOX64] Warning: Weak Symbol __gcov_flush not found, cannot apply R_X86_64_JUMP_SLOT @0x7fff0d07b0a8 (0xc7971b6)
+[BOX64] Warning: Weak Symbol ZSTD_trace_decompress_begin not found, cannot apply R_X86_64_JUMP_SLOT @0x7fff0d07b340 (0xc7976e6)
+[BOX64] Warning: Weak Symbol ZSTD_trace_decompress_end not found, cannot apply R_X86_64_JUMP_SLOT @0x7fff0d07b348 (0xc7976f6)
+[BOX64] Warning: Weak Symbol _ZTHN2v88internal12trap_handler21g_thread_in_wasm_codeE not found, cannot apply R_X86_64_JUMP_SLOT @0x7fff0d07b908 (0xc798276)
+[BOX64] Warning: Weak Symbol ZSTD_trace_compress_end not found, cannot apply R_X86_64_JUMP_SLOT @0x7fff0d07b9f0 (0xc798446)
+[BOX64] Warning: Weak Symbol ZSTD_trace_compress_begin not found, cannot apply R_X86_64_JUMP_SLOT @0x7fff0d07b9f8 (0xc798456)
+[BOX64] Warning: Weak Symbol _ZTHN10openscreen8internal20ScopedTraceOperation7traces_E not found, cannot apply R_X86_64_JUMP_SLOT @0x7fff0d07ba00 (0xc798466)
+[BOX64] Warning: Weak Symbol OPENSSL_memory_alloc not found, cannot apply R_X86_64_JUMP_SLOT @0x7fff0d07be18 (0xc798c96)
+[BOX64] Warning: Weak Symbol OPENSSL_memory_free not found, cannot apply R_X86_64_JUMP_SLOT @0x7fff0d07be20 (0xc798ca6)
+[BOX64] Warning: Weak Symbol sdallocx not found, cannot apply R_X86_64_JUMP_SLOT @0x7fff0d07be28 (0xc798cb6)
+[BOX64] Warning: Weak Symbol OPENSSL_memory_get_size not found, cannot apply R_X86_64_JUMP_SLOT @0x7fff0d07be30 (0xc798cc6)
+[BOX64] Warning: Weak Symbol _ZTHN3re25hooks7contextE not found, cannot apply R_X86_64_JUMP_SLOT @0x7fff0d07c9a0 (0xc79a3a6)
+[BOX64] Using emulated crashhandler.so
+[1210/194647.414237:WARNING:crash_reporting.cc(271)] Failed to set crash key: UserID with value: 0
+[1210/194647.414523:WARNING:crash_reporting.cc(271)] Failed to set crash key: BuildID with value: 1794536281
+[1210/194647.414534:WARNING:crash_reporting.cc(271)] Failed to set crash key: SteamUniverse with value: Public
+[1210/194647.414541:WARNING:crash_reporting.cc(271)] Failed to set crash key: Vendor with value: Valve
+[1210/194647.414548:WARNING:crash_reporting.cc(271)] Failed to set crash key: Platform with value: Linux
+[BOX64] Using emulated /home/xlie/.local/share/Steam/steamrt64/libGLESv2.so
+[BOX64] Warning: Weak Symbol _ZTHN2gl20gCurrentValidContextE not found, cannot apply R_X86_64_JUMP_SLOT @0x7fff1764bca0 (0x614046)
+[BOX64] Warning: Weak Symbol _ZTHN3egl14gCurrentThreadE not found, cannot apply R_X86_64_JUMP_SLOT @0x7fff1764c3f8 (0x614ef6)
+[BOX64] Using emulated /home/xlie/.local/share/Steam/steamrt64/libEGL.so
+[BOX64] Using native(wrapped) libvulkan.so
+[BOX64] Using native(wrapped) libX11-xcb.so.1
+[BOX64] Using native(wrapped) libva.so.2
+[BOX64] Using native(wrapped) libva-drm.so.2
+12/10 19:47:12 minidumps folder is set to /tmp/dumps
+[5557:5557:1210/194714.972913:ERROR:atom_cache.cc(229)] Add STEAM_GAME to kAtomsToCache
+[BOX64] Using emulated /home/xlie/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/pressure-vessel/bin/../../steamrt3c_platform_3c.0.20261103.268067/files/lib/x86_64-linux-gnu/libayatana-appindicator.so.1
+[BOX64] Using emulated /home/xlie/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/pressure-vessel/bin/../../steamrt3c_platform_3c.0.20261103.268067/files/lib/x86_64-linux-gnu/libayatana-indicator.so.7
+[BOX64] Using emulated /home/xlie/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/pressure-vessel/bin/../../steamrt3c_platform_3c.0.20261103.268067/files/lib/x86_64-linux-gnu/libdbusmenu-gtk.so.4
+[BOX64] Using emulated /home/xlie/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/pressure-vessel/bin/../../steamrt3c_platform_3c.0.20261103.268067/files/lib/x86_64-linux-gnu/libdbusmenu-glib.so.4
+[BOX64] Error loading needed lib libunity.so.9
+[BOX64] Warning: Cannot dlopen("libunity.so.9"/0x7fff01cc74c3, 1)
+[BOX64] Using emulated /home/xlie/.local/share/Steam/steamrt64/friendsui.so
+Desktop state changed: desktop: { pos:    0,   0 size: 1440,3216 } primary: { pos:    0,   0 size: 1440,3216 }
+Caching cursor image for , size 96x96, serial 2, cache size = 0
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM LRCPC LRCPC2 FLAGM2 FRINT FCMA
+[BOX64] Running on Cortex-A510 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 19.2 MHz emulating 2.4 GHz
+[BOX64] Detected 48bits at least of address space
+[BOX64] BOX64 will force the used of emulated libs for libfontconfig.so.1 libpangoft2-1.0.so.0 libpango-1.0.so.0 
+[BOX64] Counted 90 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: ./:bin/:/home/xlie/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/bin/:/usr/local/bin/:/usr/bin/:/bin/:/usr/local/sbin/:/var/lib/flatpak/exports/bin/:/usr/bin/site_perl/:/usr/bin/vendor_perl/:/usr/bin/core_perl/:/home/xlie/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/pressure-vessel/bin/
+[BOX64] Looking for /home/xlie/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/bin/steam-runtime-launch-client
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM LRCPC LRCPC2 FLAGM2 FRINT FCMA
+[BOX64] Running on Cortex-A510 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 19.2 MHz emulating 2.4 GHz
+[BOX64] BOX64ENV: Variables overridden:
+        BOX64_EMULATED_LIBS=libfontconfig.so.1:libpangoft2-1.0.so.0:libpango-1.0.so.0
+        BOX64_LOG=1
+        BOX64_NOGTK=1
+[BOX64] argv[1]="--alongside-steam"
+[BOX64] argv[2]="--"
+[BOX64] argv[3]="lspci"
+[BOX64] argv[4]="-mm"
+[BOX64] argv[5]="-n"
+[BOX64] Rename process to "steam-runtime-launch-client"
+[BOX64] Using emulated /home/xlie/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/pressure-vessel/bin/../lib/x86_64-linux-gnu/steam-runtime-tools-0/libglib-2.0.so.0
+[BOX64] Using emulated /home/xlie/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/pressure-vessel/bin/../lib/x86_64-linux-gnu/steam-runtime-tools-0/libgobject-2.0.so.0
+[BOX64] Using emulated /home/xlie/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/pressure-vessel/bin/../lib/x86_64-linux-gnu/steam-runtime-tools-0/libgio-2.0.so.0
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /home/xlie/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/pressure-vessel/bin/../lib/x86_64-linux-gnu/steam-runtime-tools-0/libgmodule-2.0.so.0
+[BOX64] Using native(wrapped) libz.so.1
+[BOX64] Using native(wrapped) libresolv.so.2
+[BOX64] Using emulated /home/xlie/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/pressure-vessel/bin/../lib/x86_64-linux-gnu/steam-runtime-tools-0/libffi.so.6
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM LRCPC LRCPC2 FLAGM2 FRINT FCMA
+[BOX64] Running on Cortex-A510 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 19.2 MHz emulating 2.4 GHz
+[BOX64] Detected 48bits at least of address space
+[BOX64] BOX64 will force the used of emulated libs for libfontconfig.so.1 libpangoft2-1.0.so.0 libpango-1.0.so.0 
+[BOX64] Counted 76 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: ./:bin/:/home/xlie/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/bin/:/usr/local/bin/:/usr/bin/:/bin/:/usr/local/sbin/:/var/lib/flatpak/exports/bin/:/usr/bin/site_perl/:/usr/bin/vendor_perl/:/usr/bin/core_perl/
+[BOX64] Looking for /home/xlie/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/pressure-vessel/libexec/steam-runtime-tools-0/x86_64-linux-gnu-exec
+[BOX64] BOX64ENV: Variables overridden:
+        BOX64_EMULATED_LIBS=libfontconfig.so.1:libpangoft2-1.0.so.0:libpango-1.0.so.0
+        BOX64_LOG=1
+[BOX64] argv[1]="--compatible-rlimit"
+[BOX64] argv[2]="--"
+[BOX64] argv[3]="lspci"
+[BOX64] argv[4]="-mm"
+[BOX64] argv[5]="-n"
+[BOX64] Rename process to "x86_64-linux-gnu-exec"
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+Error: XRRGetOutputInfo() is not available
+[5557:5557:1210/194726.863871:ERROR:atom_cache.cc(229)] Add _NET_WM_STATE_KEEP_ABOVE to kAtomsToCache
+[5671:5671:1210/194732.645726:ERROR:gl_surface_presentation_helper.cc(260)] GetVSyncParametersIfAvailable() failed for 1 times!
+[5671:5671:1210/194735.777714:ERROR:gl_surface_presentation_helper.cc(260)] GetVSyncParametersIfAvailable() failed for 2 times!
+[2026-12-10 19:48:44] Background update loop checking for update. . .
+[2026-12-10 19:48:44] Checking for available updates...
+[2026-12-10 19:48:44] Downloading manifest: https://client-update.fastly.steamstatic.com/steam_client_steamrt64
+[2026-12-10 19:48:44] Manifest download: send request
+[2026-12-10 19:48:45] Manifest download: waiting for download to finish
+[2026-12-10 19:48:45] Manifest download: finished
+[2026-12-10 19:48:45] Download skipped: /steam_client_steamrt64 version 1794536281, installed version 1794536281, existing pending version 0
+[2026-12-10 19:48:45] Nothing to do
+

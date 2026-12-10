@@ -165,6 +165,7 @@ typedef int32_t (*iFpppuppppppp_t)(void*, void*, void*, uint32_t, void*, void*, 
 	GO(g_list_sort_with_data, pFppp_t) \
 	GO(g_node_copy_deep, pFppp_t) \
 	GO(g_once_impl, pFppp_t) \
+	GO(g_ptr_array_copy, pFppp_t) \
 	GO(g_queue_find_custom, pFppp_t) \
 	GO(g_slist_copy_deep, pFppp_t) \
 	GO(g_slist_find_custom, pFppp_t) \

@@ -327,7 +327,7 @@ GO(vkGetPhysicalDeviceSurfaceSupportKHR, iFpupp)
 
 // VK_KHR_xcb_surface
 GOM(vkCreateXcbSurfaceKHR, iFEpppp)
-GO(vkGetPhysicalDeviceXcbPresentationSupportKHR, uFpubp)
+GO(vkGetPhysicalDeviceXcbPresentationSupportKHR, uFpupu)
 
 // VK_KHR_xlib_surface
 GOM(vkCreateXlibSurfaceKHR, iFEpppp)

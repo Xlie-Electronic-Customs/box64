@@ -83,7 +83,7 @@ EXPORT void* my_vkGetDeviceProcAddr(x64emu_t* emu, void* device, void* name)
         fillVulkanProcWrapper(emu->context);
 
     k = kh_get(symbolmap, emu->context->vkmymap, rname);
-    int is_my = (k==kh_end(emu->context->vkmymap))?0:1;
+    int is_my = (!box64_is32bits && k!=kh_end(emu->context->vkmymap))?1:0;
     void* symbol = getprocaddr(device, name);
     void* fnc = NULL;
     if(symbol && is_my) {   // only wrap if symbol exist
@@ -120,7 +120,7 @@ EXPORT void* my_vkGetInstanceProcAddr(x64emu_t* emu, void* instance, void* name)
     // check if vkprocaddress is filled, and search for lib and fill it if needed
     // get proc adress using actual glXGetProcAddress
     k = kh_get(symbolmap, emu->context->vkmymap, rname);
-    int is_my = (k==kh_end(emu->context->vkmymap))?0:1;
+    int is_my = (!box64_is32bits && k!=kh_end(emu->context->vkmymap))?1:0;
     void* symbol = getprocaddr(instance, (void*)rname);
     void* fnc = NULL;
     if(!symbol) {
@@ -154,7 +154,7 @@ void* my_GetVkProcAddr(x64emu_t* emu, void* name, void*(*getaddr)(const char*))
     // check if vkprocaddress is filled, and search for lib and fill it if needed
     // get proc adress using actual glXGetProcAddress
     k = kh_get(symbolmap, emu->context->vkmymap, rname);
-    int is_my = (k==kh_end(emu->context->vkmymap))?0:1;
+    int is_my = (!box64_is32bits && k!=kh_end(emu->context->vkmymap))?1:0;
     void* symbol = getaddr(rname);
     if(!symbol) {
         printf_dlsym_prefix(0, LOG_DEBUG, "%p\n", NULL);
@@ -187,7 +187,7 @@ void* my_GetVkProcAddr2(x64emu_t* emu, void* a, void* name, void*(*getaddr)(void
 
     // get proc adress using actual glXGetProcAddress
     k = kh_get(symbolmap, emu->context->vkmymap, rname);
-    int is_my = (k==kh_end(emu->context->vkmymap))?0:1;
+    int is_my = (!box64_is32bits && k!=kh_end(emu->context->vkmymap))?1:0;
     void* symbol = getaddr(a, rname);
     if(!symbol) {
         printf_dlsym_prefix(0, LOG_DEBUG, "%p\n", NULL);

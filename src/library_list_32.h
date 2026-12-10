@@ -43,6 +43,8 @@ GO("libEGL.so", libegl)
 GO("libEGL.so.1", libegl)
 GO("libGLX.so", libglx)
 GO("libGLX.so.0", libglx)
+GO("libvulkan.so.1", vulkan)
+GO("libvulkan.so", vulkan)
 
 GO("libX11.so", libx11)
 GO("libXdamage.so", libxdamage)
