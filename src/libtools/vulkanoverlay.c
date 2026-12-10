@@ -305,6 +305,7 @@ void freeVulkanOverlay(my_vulkanoverlay_t* v)
 #define GO_uFpup(A, B, N)      static uint32_t my_##A##_##N(void* a, uint32_t b, void* c) {return (uint32_t)F3(A, SIGFMT(B), N);}
 #define GO_uFpupp(A, B, N)     static uint32_t my_##A##_##N(void* a, uint32_t b, void* c, void* d) {return (uint32_t)F4(A, SIGFMT(B), N);}
 #define GO_uFpubp(A, B, N)     static uint32_t my_##A##_##N(void* a, uint32_t b, void* c, void* d) {return (uint32_t)F4(A, SIGFMT(B), N);}
+#define GO_uFpupu(A, B, N)     static uint32_t my_##A##_##N(void* a, uint32_t b, void* c, uint32_t d) {return (uint32_t)F4(A, SIGFMT(B), N);}
 #define GO_UFpp(A, B, N)       static uint64_t my_##A##_##N(void* a, void* b) {return (uint64_t)F2(A, SIGFMT(B), N);}
 #define GO_UFpu(A, B, N)       static uint64_t my_##A##_##N(void* a, uint32_t b) {return (uint64_t)F2(A, SIGFMT(B), N);}
 #define GO_UFpUU(A, B, N)      static uint64_t my_##A##_##N(void* a, uint64_t b, uint64_t c) {return (uint64_t)F3(A, SIGFMT(B), N);}
