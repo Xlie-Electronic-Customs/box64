@@ -39,9 +39,12 @@ EXPORT int my32_vkEnumerateInstanceExtensionProperties(
 
     uint32_t capacity;
     memcpy(&capacity, propertyCount, sizeof(capacity));
+    printf_log(LOG_DEBUG, "Box32 vkEnumerateInstanceExtensionProperties: native=%p layer=%p count=%p properties=%p capacity=%u\n",
+               (void*)fnc, (const void*)layerName, (void*)propertyCount, properties, capacity);
     if(!properties) {
         uint32_t count = 0;
         int ret = fnc(layerName, &count, NULL);
+        printf_log(LOG_DEBUG, "Box32 vkEnumerateInstanceExtensionProperties: count-only result=%d count=%u\n", ret, count);
         memcpy(propertyCount, &count, sizeof(count));
         return ret;
     }
@@ -54,6 +57,7 @@ EXPORT int my32_vkEnumerateInstanceExtensionProperties(
 
     uint32_t count = capacity;
     int ret = fnc(layerName, &count, native_properties);
+    printf_log(LOG_DEBUG, "Box32 vkEnumerateInstanceExtensionProperties: result=%d count=%u\n", ret, count);
     uint32_t copied = count < capacity ? count : capacity;
     if(copied)
         memcpy(properties, native_properties, copied * sizeof(*native_properties));
