@@ -161,7 +161,17 @@ void* my_GetVkProcAddr(x64emu_t* emu, void* name, void*(*getaddr)(const char*))
         return NULL;    // easy
     }
     void* fnc = NULL;
-    if(is_my) {
+    if(box64_is32bits) {
+        // Box32 has its own ABI converters for selected Vulkan entry points.
+        char tmp[200];
+        strcpy(tmp, "my32_");
+        strcat(tmp, rname);
+        void* custom = dlsym(emu->context->box64lib, tmp);
+        if(custom) {
+            fnc = symbol;
+            symbol = custom;
+        }
+    } else if(is_my) {
         // try again, by using custom "my_" now...
         char tmp[200];
         strcpy(tmp, "my_");
@@ -194,7 +204,16 @@ void* my_GetVkProcAddr2(x64emu_t* emu, void* a, void* name, void*(*getaddr)(void
         return NULL;    // easy
     }
     void* fnc = NULL;
-    if(is_my) {
+    if(box64_is32bits) {
+        char tmp[200];
+        strcpy(tmp, "my32_");
+        strcat(tmp, rname);
+        void* custom = dlsym(emu->context->box64lib, tmp);
+        if(custom) {
+            fnc = symbol;
+            symbol = custom;
+        }
+    } else if(is_my) {
         // try again, by using custom "my_" now...
         char tmp[200];
         strcpy(tmp, "my_");
