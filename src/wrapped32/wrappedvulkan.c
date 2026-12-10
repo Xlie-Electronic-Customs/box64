@@ -29,10 +29,9 @@ typedef struct vulkan_extension_properties_s {
     uint32_t specVersion;
 } vulkan_extension_properties_t;
 
-EXPORT int my32_vkEnumerateInstanceExtensionProperties(
+EXPORT int my32_vkEnumerateInstanceExtensionProperties(x64emu_t* emu,
         const char* layerName, uint32_t* propertyCount, void* properties)
 {
-    x64emu_t* emu = thread_get_emu();
     vulkan_enum_ext_fn fnc = getBridgeFnc2((void*)R_RIP);
     if(!fnc || !propertyCount)
         return -3;

@@ -85,6 +85,7 @@ typedef int32_t (*iFpppuppp_t)(void*, void*, void*, uint32_t, void*, void*, void
 	GO(vkFreeMemory, vFppp_t) \
 	GO(vkCreateDeferredOperationKHR, iFppp_t) \
 	GO(vkCreateInstance, iFppp_t) \
+	GO(vkEnumerateInstanceExtensionProperties, iFppp_t) \
 	GO(vkReleaseCapturedPipelineDataKHR, iFppp_t) \
 	GO(vkAllocateMemory, iFpppp_t) \
 	GO(vkCreateAccelerationStructureKHR, iFpppp_t) \

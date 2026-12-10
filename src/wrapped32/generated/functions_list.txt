@@ -3950,4 +3950,6 @@ wrappedvulkan:
 - pFpp:
   - vkGetDeviceProcAddr
   - vkGetInstanceProcAddr
+- iFppp:
+  - vkEnumerateInstanceExtensionProperties
 wrappedxinerama:

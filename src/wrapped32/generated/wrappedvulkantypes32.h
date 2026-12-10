@@ -13,9 +13,11 @@
 #endif
 
 typedef void* (*pFpp_t)(void*, void*);
+typedef int32_t (*iFppp_t)(void*, void*, void*);
 
 #define SUPER() ADDED_FUNCTIONS() \
 	GO(vkGetDeviceProcAddr, pFpp_t) \
-	GO(vkGetInstanceProcAddr, pFpp_t)
+	GO(vkGetInstanceProcAddr, pFpp_t) \
+	GO(vkEnumerateInstanceExtensionProperties, iFppp_t)
 
 #endif // __wrappedvulkanTYPES32_H_

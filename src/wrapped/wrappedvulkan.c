@@ -32,8 +32,21 @@ typedef void(*vFpUp_t)      (void*, uint64_t, void*);
 #define ADDED_SUPER 1
 #include "wrappercallback.h"
 
+// The Vulkan proc-address overlay is shared with Box32, whose generic
+// wrapper dispatches must use the 32-bit argument decoder.
+extern void iFEppp_32(x64emu_t* emu, uintptr_t fnc);
+
 void fillVulkanProcWrapper(box64context_t*);
 void freeVulkanProcWrapper(box64context_t*);
+
+EXPORT int my_vkEnumerateInstanceExtensionProperties(x64emu_t* emu,
+        const char* layerName, uint32_t* propertyCount, void* properties)
+{
+    iFppp_t fnc = getBridgeFnc2((void*)R_RIP);
+    if(!fnc)
+        fnc = my->vkEnumerateInstanceExtensionProperties;
+    return fnc ? fnc((void*)layerName, (void*)propertyCount, properties) : -3;
+}
 
 static symbol1_t* getWrappedSymbol(x64emu_t* emu, const char* rname, int warning, khint_t *k_)
 {
@@ -168,6 +181,8 @@ void* my_GetVkProcAddr(x64emu_t* emu, void* name, void*(*getaddr)(const char*))
         strcat(tmp, rname);
         void* custom = dlsym(emu->context->box64lib, tmp);
         if(custom) {
+            if(!strcmp(rname, "vkEnumerateInstanceExtensionProperties"))
+                return (void*)AddCheckBridge2(emu->context->system, (wrapper_t)iFEppp_32, custom, symbol, 0, rname);
             fnc = symbol;
             symbol = custom;
         }
@@ -210,6 +225,8 @@ void* my_GetVkProcAddr2(x64emu_t* emu, void* a, void* name, void*(*getaddr)(void
         strcat(tmp, rname);
         void* custom = dlsym(emu->context->box64lib, tmp);
         if(custom) {
+            if(!strcmp(rname, "vkEnumerateInstanceExtensionProperties"))
+                return (void*)AddCheckBridge2(emu->context->system, (wrapper_t)iFEppp_32, custom, symbol, 0, rname);
             fnc = symbol;
             symbol = custom;
         }
