@@ -7730,7 +7730,6 @@ wrappedvulkan:
 - iFppp:
   - vkCreateDeferredOperationKHR
   - vkCreateInstance
-  - vkEnumerateInstanceExtensionProperties
   - vkReleaseCapturedPipelineDataKHR
 - iFpppp:
   - vkAllocateMemory

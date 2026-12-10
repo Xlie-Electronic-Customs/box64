@@ -39,15 +39,6 @@ extern void iFEppp_32(x64emu_t* emu, uintptr_t fnc);
 void fillVulkanProcWrapper(box64context_t*);
 void freeVulkanProcWrapper(box64context_t*);
 
-EXPORT int my_vkEnumerateInstanceExtensionProperties(x64emu_t* emu,
-        const char* layerName, uint32_t* propertyCount, void* properties)
-{
-    iFppp_t fnc = getBridgeFnc2((void*)R_RIP);
-    if(!fnc)
-        fnc = my->vkEnumerateInstanceExtensionProperties;
-    return fnc ? fnc((void*)layerName, (void*)propertyCount, properties) : -3;
-}
-
 static symbol1_t* getWrappedSymbol(x64emu_t* emu, const char* rname, int warning, khint_t *k_)
 {
     khint_t k = kh_get(symbolmap, emu->context->vkwrappers, rname);
